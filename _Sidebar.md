@@ -1,1 +1,1 @@
-Need to update the project image.
+![](http://i.imgur.com/dN1tRuK.png)
