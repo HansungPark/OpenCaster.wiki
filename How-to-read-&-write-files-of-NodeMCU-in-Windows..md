@@ -1,6 +1,3 @@
-**<How to read & write files of NodeMCU in Windows>**
-
-
 1) How to use commands of Python.
 
 
