@@ -8,7 +8,7 @@
     Example usage on Discovery board:
 
     >>> import pyb, sdcard, os
-    >>> sd = sdcard.SDCard(pyb.SPI(1), pyb.Pin.board.X5)
+    >>> sd = sdcard.SDCard(pyb.SPI(1), pyb.Pin.board.PA4)
     >>> pyb.mount(sd, '/sd2')
     >>> os.listdir('/')
 
