@@ -1,7 +1,7 @@
 1) Download a SDCARD.py in the below link.
 [SDCARD Python Library in Github](https://github.com/micropython/micropython/blob/master/drivers/sdcard/sdcard.py)
 
-2) Copy SDCARD.py file to memory of Discovery or NodeMCU board.
+2) Copy SDCARD.py file to memory of Discovery or NodeMCU board for using as the sdcard library.
 
 3) Refer to the following descriptions.
 
