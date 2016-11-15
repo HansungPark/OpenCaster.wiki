@@ -1,9 +1,9 @@
-You can download a SDCARD.py in the below link.
+1) Download a SDCARD.py in the below link.
 [SDCARD Python Library in Github](https://github.com/micropython/micropython/blob/master/drivers/sdcard/sdcard.py)
 
-Micro Python driver for SD cards using SPI bus.
-Requires an SPI bus and a CS pin.  Provides readblocks and writeblocks
-methods so the device can be mounted as a filesystem.
+2) Copy SDCARD.py file to memory of Discovery or NodeMCU board.
+
+3) Refer to the following descriptions.
 
 Example usage on Discovery board:
 
