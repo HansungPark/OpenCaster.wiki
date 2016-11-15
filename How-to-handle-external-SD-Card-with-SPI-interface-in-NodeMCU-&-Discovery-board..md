@@ -5,17 +5,21 @@
 
 3) Refer to the following descriptions.
 
-Example usage on Discovery board:
+    Example usage on Discovery board:
 
     >>> import pyb, sdcard, os
     >>> sd = sdcard.SDCard(pyb.SPI(1), pyb.Pin.board.X5)
     >>> pyb.mount(sd, '/sd2')
     >>> os.listdir('/')
 
-Example usage on NodeMCU:
+    Example usage on NodeMCU:
 
     >>> import machine, sdcard, os
     >>> sd = sdcard.SDCard(machine.SPI(0), machine.Pin(15))
     >>> os.umount()
     >>> os.VfsFat(sd, "")
     >>> os.listdir()
+
+Micro Python driver for SD cards using SPI bus.
+Requires an SPI bus and a CS pin.  Provides readblocks and writeblocks
+methods so the device can be mounted as a filesystem.
