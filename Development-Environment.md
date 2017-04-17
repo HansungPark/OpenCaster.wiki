@@ -22,10 +22,9 @@
  $ git clone https://github.com/micropython/micropython.git
 2. $ cd micropython
 3. $ git submodule update --init
-4. $ make -C mpy-cross
-5. $ cd micropython/mpy_cross
-6. $ make BOARD=STM32F4DISC
-7. $ cd micropython/stmhal
-8. $ make BOARD=STM32F4DISC
+4. $ cd micropython/mpy_cross
+5. $ make BOARD=STM32F4DISC
+6. $ cd micropython/stmhal
+7. $ make BOARD=STM32F4DISC
 
 *. web : https://github.com/micropython/micropython/wiki/Board-STM32F407-Discovery
