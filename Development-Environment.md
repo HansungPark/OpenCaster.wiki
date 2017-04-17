@@ -18,6 +18,7 @@
 0. install cross compiler <br>
   sudo apt-get install gcc-arm-none-eabi
   sudo apt-get install libnewlib-arm-none-eabi
+  sudo apt-get install dfu-util
 1. download from micropython github <br>
  $ git clone https://github.com/micropython/micropython.git
 2. $ cd micropython
@@ -26,5 +27,7 @@
 5. $ make BOARD=STM32F4DISC
 6. $ cd micropython/stmhal
 7. $ make BOARD=STM32F4DISC
+8. To flash the micro python image,
+   $ dfu-util -a 0 -d 0483:df11 -D build-STM32F4DISC/firmware.dfu
 
 *. web : https://github.com/micropython/micropython/wiki/Board-STM32F407-Discovery
